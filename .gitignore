@@ -1,0 +1,10 @@
+dist/
+node_modules/
+design-qa.md
+assets/models/
+assets/models-4k/
+assets/models-display/
+assets/products/
+assets/products-4k/
+assets/products-display/
+assets/studio-uhd.webp

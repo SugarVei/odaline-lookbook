@@ -1,0 +1,10 @@
+{
+  "name": "odaline-lookbook",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node serve.mjs",
+    "build": "node build-offline.mjs dist/odaline-lookbook.html",
+    "build:offline": "node build-offline.mjs"
+  }
+}

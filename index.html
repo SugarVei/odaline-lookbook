@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f3ef">
+  <title>ODALINE — Salt Line, Autumn Winter 2026</title>
+  <meta name="description" content="Explore eight autumn and winter looks and the 24 pieces worn on the Odaline runway.">
+  <meta property="og:title" content="Odaline — Salt Line">
+  <meta property="og:image" content="https://works.sugarv.mom/assets/odaline-cover.webp">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="assets/fonts/syncopate.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="runway.css">
+  <link rel="stylesheet" href="panels.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="panels.js"></script>
+  <script defer src="runway.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <nav class="sections" aria-label="Sections">
+      <button class="current" data-action="runway">Runway</button>
+      <button data-action="atelier">Atelier</button>
+      <button data-action="journal">Journal</button>
+    </nav>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><i class="icon menu-icon"></i></button>
+    <h1><button class="wordmark" data-action="runway" aria-label="Odaline runway">Odaline</button></h1>
+    <nav class="utilities" aria-label="Account and shopping">
+      <button class="signin" data-action="signin">Sign in</button>
+      <button class="search-button" data-action="search" aria-label="Search collection"><i class="icon search-icon"></i></button>
+      <button class="bag-button" data-action="bag" aria-label="Shopping bag"><i class="icon bag-icon"></i><span class="bag-label">Bag </span><span class="bag-count">(0)</span></button>
+    </nav>
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile sections" hidden>
+      <button data-action="runway">Runway</button><button data-action="atelier">Atelier</button><button data-action="journal">Journal</button><button data-action="signin">Sign in</button>
+    </nav>
+  </header>
+  <main class="lookbook">
+    <aside class="rail" aria-label="Pieces from the runway"><div class="rail-track"></div></aside>
+    <section class="stage" tabindex="0" aria-label="Interactive runway. Drag left or right, scroll, or use the arrow keys to browse eight looks." aria-roledescription="carousel">
+      <div class="studio"></div><div class="lineup" aria-hidden="true"></div>
+      <div class="collection">
+        <p class="line-name">Salt Line</p>
+        <h2>Autumn Winter 2026</h2>
+        <p class="collection-note">Salt Line: wool and suede weathered by sea air, cut long and loose for the walk home along the harbour wall.</p>
+      </div>
+      <div class="look-caption">
+        <div class="look-identity" aria-live="polite" aria-atomic="true">
+          <p class="look-title">Butter mohair</p><p class="look-count">Look 05</p>
+        </div>
+        <div class="look-foot"><button class="shop-link" data-action="shop">Shop the look</button><div class="progress" aria-label="Select a look"></div></div>
+      </div>
+      <div class="drag-cursor" aria-hidden="true"><i class="icon previous-icon"></i><i class="icon next-icon"></i></div>
+    </section>
+  </main>
+</body>
+</html>
